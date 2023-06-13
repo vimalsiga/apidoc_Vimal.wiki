@@ -16,6 +16,8 @@ POST `https://api.sounddate.com/profile/sound`
 ## Post Body
 The sound file.
 
+
+
 **Note: **The sound file must be 5 minutes or shorter.
 
 ## Sample Request
@@ -29,3 +31,10 @@ The sound file.
 
 `{sound file}`
 
+
+## Response
+
+| Element | Description                  | Type    | Notes             |
+|---------|------------------------------|---------|-------------------|
+| id      | The id of the new sound file | integer |                   |
+| length  | The length of the sound file | float   | Length in seconds |
