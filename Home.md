@@ -38,3 +38,12 @@ The sound file.
 |---------|------------------------------|---------|-------------------|
 | id      | The id of the new sound file | integer |                   |
 | length  | The length of the sound file | float   | Length in seconds |
+
+
+## Sample Response
+
+`{`
+`"id": 3543,`
+   `"length": 19.8`
+`}`
+
